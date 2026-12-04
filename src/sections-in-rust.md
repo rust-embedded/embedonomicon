@@ -26,7 +26,7 @@ Five `extern "C"` variables are declared to reference specific memory locations.
 Our linker script defines each symbol, so we do not need to worry about their 
 exact placement.
 
-## Pointer proventace
+## Pointer provenance
 
 To initialize the `.bss` section, we take the address of `_sbss` `u8` variable, 
 which points to the start of the `.bss` section. Then we write an arbitrary 
